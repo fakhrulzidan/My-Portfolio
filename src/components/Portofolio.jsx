@@ -6,12 +6,16 @@ const Portfolio = () => {
   const [selectedProject, setSelectedProject] = useState(null);
 
   return (
-    <section id="portfolio" className="relative pt-32 scroll-mt-32">
+    <section
+      id="portfolio"
+      className="relative pt-24 sm:pt-32 scroll-mt-32 px-6"
+    >
       {/* GLASS CONTAINER */}
       <div
         className="
           max-w-7xl mx-auto
-          px-12 py-16
+          px-6 sm:px-10 md:px-12
+          py-10 sm:py-14 md:py-16
           rounded-3xl
           bg-white/5
           backdrop-blur-xl
@@ -19,14 +23,20 @@ const Portfolio = () => {
         "
       >
         {/* TITLE */}
-        <div className="text-center mb-14">
-          <h2 className="text-3xl font-semibold text-white mb-3">
+        <div className="text-center mb-10 sm:mb-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold text-white mb-2">
             My Portfolio
           </h2>
         </div>
 
         {/* GRID */}
-        <div className="grid grid-cols-3 gap-10">
+        <div
+          className="
+            grid
+            grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+            gap-6 sm:gap-8 md:gap-10
+          "
+        >
           {projects.map((project, index) => (
             <div
               key={index}
@@ -47,12 +57,13 @@ const Portfolio = () => {
               "
             >
               {/* IMAGE */}
-              <div className="overflow-hidden rounded-xl mb-5">
+              <div className="overflow-hidden rounded-xl mb-4">
                 <img
                   src={project.image}
                   alt={project.title}
                   className="
                     w-full
+                    aspect-[16/10]
                     object-cover
                     transition
                     duration-500
@@ -62,11 +73,15 @@ const Portfolio = () => {
               </div>
 
               {/* TEXT */}
-              <div className="flex flex-col h-fit">
-                <h3 className="text-white font-medium mb-1">{project.title}</h3>
-                <p className="text-white/50 text-sm">{project.category}</p>
+              <div className="flex flex-col gap-1">
+                <h3 className="text-white font-medium">
+                  {project.title}
+                </h3>
+                <p className="text-white/50 text-sm">
+                  {project.category}
+                </p>
 
-                {/* SEE DETAIL – BOTTOM END */}
+                {/* SEE DETAIL */}
                 <span
                   className="
                     self-end

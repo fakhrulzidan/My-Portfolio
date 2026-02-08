@@ -4,7 +4,8 @@ const About = () => {
   return (
     <section
       id="about"
-      className="scroll-mt-32
+      className="
+        scroll-mt-32
         relative
         flex flex-col
         items-center
@@ -15,42 +16,45 @@ const About = () => {
       {/* DOODLE BACKGROUND */}
       <div
         className="
-            absolute inset-0
-            bg-repeat
-            bg-[length:514.67px_386px]
-            "
+          absolute inset-0
+          bg-repeat
+          bg-[length:514.67px_386px]
+          opacity-40
+          pointer-events-none
+        "
         style={{
           backgroundImage: `url(${Doodle})`,
         }}
       />
+
       {/* BLUR RECTANGLE BACKGROUND */}
       <div
         className="
-                flex
-                items-center
-                justify-center
-                w-full
-                py-8
-                mb-12
-                bg-white/10
-                backdrop-blur-xs
-            "
+          relative z-10
+          flex items-center justify-center
+          w-full
+          py-6 sm:py-8
+          mb-10 sm:mb-12
+          bg-white/10
+          backdrop-blur-xs
+        "
       >
         {/* ABOUT ME PILL */}
         <div
           className="
-                px-16 py-3
-                rounded-full
-                bg-gradient-to-l
-                from-white/40
-                via-white/20
-                to-white/10
-                backdrop-blur-lg
-                border border-white/30
-                text-xl
-                font-medium
-                text-white
-                "
+            px-8 sm:px-12 md:px-16
+            py-2 sm:py-3
+            rounded-full
+            bg-gradient-to-l
+            from-white/40
+            via-white/20
+            to-white/10
+            backdrop-blur-lg
+            border border-white/30
+            text-base sm:text-lg md:text-xl
+            font-medium
+            text-white
+          "
         >
           About Me
         </div>
@@ -59,10 +63,12 @@ const About = () => {
       {/* ABOUT TEXT */}
       <p
         className="
-            max-w-3xl
-            text-white/80
-            text-2xl
-            leading-relaxed
+          relative z-10
+          max-w-3xl
+          text-white/80
+          text-base sm:text-lg md:text-xl lg:text-2xl
+          leading-relaxed
+          px-6
         "
       >
         Mahasiswa Informatika dengan minat pada pengembangan perangkat lunak,
@@ -77,11 +83,12 @@ const About = () => {
       {/* TECH STACK TITLE */}
       <h3
         className="
-            mt-24
-            mb-12
-            text-4xl
-            font-semibold
-            text-white
+          relative z-10
+          mt-16 sm:mt-24
+          mb-8 sm:mb-12
+          text-2xl sm:text-3xl md:text-4xl
+          font-semibold
+          text-white
         "
       >
         My Tech Stack
@@ -90,24 +97,24 @@ const About = () => {
       {/* GLASS PANEL */}
       <div
         className="
-            w-full
-            py-16
-            flex
-            justify-center
-            bg-white/10
-            backdrop-blur-xs
-            border-t border-b
-            border-white/20
+          relative z-10
+          w-full
+          py-12 sm:py-16
+          flex justify-center
+          bg-white/10
+          backdrop-blur-xs
+          border-t border-b
+          border-white/20
         "
       >
         <div
           className="
             grid
-            grid-cols-6
-            gap-x-16
-            gap-y-12
+            grid-cols-3 sm:grid-cols-4 md:grid-cols-6
+            gap-x-8 sm:gap-x-12 md:gap-x-16
+            gap-y-8 sm:gap-y-12
             max-w-5xl
-            "
+          "
         >
           {[
             "VSCode",
@@ -132,22 +139,22 @@ const About = () => {
             <div
               key={tech}
               className="
-                    flex
-                    items-center
-                    justify-center
-                    opacity-80
-                    hover:opacity-100
-                    transition
-                "
+                flex
+                items-center
+                justify-center
+                opacity-80
+                hover:opacity-100
+                transition
+              "
             >
               {/* nanti ganti img/icon di sini */}
-              <span className="text-white/70 text-sm">{tech}</span>
+              <span className="text-white/70 text-xs sm:text-sm">
+                {tech}
+              </span>
             </div>
           ))}
         </div>
       </div>
-
-      {/* content akan kita isi di bawah */}
     </section>
   );
 };

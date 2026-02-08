@@ -5,34 +5,45 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center overflow-hidden py-32"
+      className="relative min-h-screen flex items-center overflow-hidden py-24"
     >
-      {/* CONTENT */}
-      <div className="relative z-10 max-w-7xl mx-auto grid grid-cols-2 gap-20">
+      <div
+        className="
+          relative z-10
+          max-w-7xl mx-auto
+          grid grid-cols-1 md:grid-cols-2
+          gap-16
+          px-6 md:px-0
+        "
+      >
         {/* LEFT CONTENT */}
-        <div className="flex flex-col justify-center">
-          <span className="font-bold text-xl text-white/70 mb-4 ps-1">
+        <div className="flex flex-col justify-center text-center md:text-left">
+          <span className="font-bold text-lg text-white/70 mb-4">
             Hello, I'm
           </span>
 
-          <h1 className="text-7xl leading-[0.8] font-stretch-ultra-condensed font-semibold text-white mb-3">
-            Fakhrul Zidan <br />
-            Nurrohman
+          <h1 className="
+            text-4xl md:text-6xl xl:text-7xl
+            leading-tight md:leading-[0.9]
+            font-semibold text-white mb-4
+          ">
+            Fakhrul Zidan <br /> Nurrohman
           </h1>
 
-          <h2 className="text-lg font-bold text-[#F8E7A1] mb-6 ps-1">
+          <h2 className="text-base md:text-lg font-bold text-[#F8E7A1] mb-6">
             Software Developer & Quality Assurance
           </h2>
 
-          <p className="text-white/70 max-w-md mb-10 leading-relaxed ps-1">
+          <p className="text-white/70 max-w-md mx-auto md:mx-0 mb-10 leading-relaxed">
             Saya mengembangkan aplikasi web dan mobile dengan fokus pada
             kualitas kode dan pengalaman pengguna.
           </p>
 
           <a
-            href="/cv/Fakhrul-Zidan-Nurrohman-CV.pdf"
+            href="/cv/CV FAKHRUL ZIDAN - ENG.pdf"
             download
             className="
+              mx-auto md:mx-0
               w-fit px-6 py-3
               rounded-full
               bg-white/10
@@ -40,18 +51,12 @@ const Hero = () => {
               text-white
               backdrop-blur-md
               hover:bg-white/20
-              hover:scale-[1.03]
-              transition-all
+              transition
               inline-flex items-center gap-3
             "
           >
             <span>Download CV</span>
-
-            <img
-              src={downloadIcon}
-              alt="Download CV"
-              className="w-6 h-6 object-contain opacity-90"
-            />
+            <img src={downloadIcon} alt="" className="w-5 h-5" />
           </a>
         </div>
 
@@ -61,8 +66,7 @@ const Hero = () => {
             src={profileImg}
             alt="Profile"
             className="
-              h-[620px]
-              w-[440px]
+              w-[260px] sm:w-[320px] md:w-[400px]
               rounded-2xl
               shadow-[0_30px_80px_rgba(0,0,0,0.45)]
               border border-white/10
