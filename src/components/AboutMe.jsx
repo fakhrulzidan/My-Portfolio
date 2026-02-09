@@ -1,5 +1,6 @@
 import Doodle from "../assets/images/doodleitems.png";
-import techStacks from "../data/techStack";
+import techStack from "../data/techStack";
+import TechMarqueeRow from "./TechMarqueeRow";
 
 const About = () => {
   return (
@@ -98,67 +99,27 @@ const About = () => {
         My Tech Stack
       </h3>
 
-      {/* GLASS PANEL */}
+      {/* ===== TECH STACK GLASS PANEL ===== */}
       <div
         className="
           relative z-10
           w-full
-          py-12 sm:py-16
-          flex justify-center
+          py-14
           bg-white/10
           backdrop-blur-xs
-          border-t border-b
-          border-white/20
+          border-t border-b border-white/20
         "
       >
-        <div
-          className="
-            grid
-            grid-cols-3 sm:grid-cols-4 md:grid-cols-6
-            gap-x-8 sm:gap-x-12 md:gap-x-16
-            gap-y-8 sm:gap-y-12
-            max-w-5xl
-          "
-        >
-          {techStacks.map((tech) => (
-            <div
-              key={tech.name}
-              className="
-                flex flex-col
-                items-center
-                justify-center
-                gap-2
-                opacity-80
-                hover:opacity-100
-                transition
-                group
-              "
-              data-aos="zoom-in"
-            >
-              <div
-                className="
-                  w-12 h-12 sm:w-14 sm:h-14
-                  flex items-center justify-center
-                  rounded-xl
-                  bg-white/10
-                  border border-white/20
-                  backdrop-blur-md
-                  group-hover:bg-white/20
-                  transition
-                "
-              >
-                <img
-                  src={tech.icon}
-                  alt={tech.name}
-                  className="w-7 h-7 sm:w-8 sm:h-8 object-contain"
-                />
-              </div>
+        {/* CENTER CONTAINER */}
+        <div className="max-w-6xl mx-auto space-y-10">
+          {/* ROW 1 – LEFT */}
+          <TechMarqueeRow items={techStack} direction="left" />
 
-              <span className="text-white/70 text-[11px] sm:text-xs">
-                {tech.name}
-              </span>
-            </div>
-          ))}
+          {/* ROW 2 – RIGHT */}
+          <TechMarqueeRow items={techStack} direction="right" />
+
+          {/* ROW 3 – LEFT */}
+          <TechMarqueeRow items={techStack} direction="left" />
         </div>
       </div>
     </section>
