@@ -15,6 +15,7 @@ const Hero = () => {
           gap-16
           px-6 md:px-0
         "
+        data-aos="fade-up"
       >
         {/* LEFT CONTENT */}
         <div className="flex flex-col justify-center text-center md:text-left">
@@ -61,7 +62,7 @@ const Hero = () => {
         </div>
 
         {/* RIGHT IMAGE */}
-        <div className="flex justify-center items-center">
+        <div className="flex justify-center items-center" data-aos="fade-left">
           <img
             src={profileImg}
             alt="Profile"

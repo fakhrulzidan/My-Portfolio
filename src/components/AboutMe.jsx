@@ -1,4 +1,5 @@
 import Doodle from "../assets/images/doodleitems.png";
+import techStacks from "../data/techStack";
 
 const About = () => {
   return (
@@ -55,6 +56,7 @@ const About = () => {
             font-medium
             text-white
           "
+          data-aos="zoom-in-up"
         >
           About Me
         </div>
@@ -70,6 +72,7 @@ const About = () => {
           leading-relaxed
           px-6
         "
+        data-aos="zoom-in-down"
       >
         Mahasiswa Informatika dengan minat pada pengembangan perangkat lunak,
         khususnya aplikasi web dan mobile. Terbiasa mengerjakan proyek berbasis
@@ -90,6 +93,7 @@ const About = () => {
           font-semibold
           text-white
         "
+        data-aos="zoom-out-down"
       >
         My Tech Stack
       </h3>
@@ -116,40 +120,42 @@ const About = () => {
             max-w-5xl
           "
         >
-          {[
-            "VSCode",
-            "Flutter",
-            "Android",
-            "Kotlin",
-            "Firebase",
-            "Git",
-            "Bootstrap",
-            "Tailwind",
-            "HTML",
-            "JavaScript",
-            "PHP",
-            "Java",
-            "Trello",
-            "GitHub",
-            "Figma",
-            "Python",
-            "Postman",
-            "CI/CD",
-          ].map((tech) => (
+          {techStacks.map((tech) => (
             <div
-              key={tech}
+              key={tech.name}
               className="
-                flex
+                flex flex-col
                 items-center
                 justify-center
+                gap-2
                 opacity-80
                 hover:opacity-100
                 transition
+                group
               "
+              data-aos="zoom-in"
             >
-              {/* nanti ganti img/icon di sini */}
-              <span className="text-white/70 text-xs sm:text-sm">
-                {tech}
+              <div
+                className="
+                  w-12 h-12 sm:w-14 sm:h-14
+                  flex items-center justify-center
+                  rounded-xl
+                  bg-white/10
+                  border border-white/20
+                  backdrop-blur-md
+                  group-hover:bg-white/20
+                  transition
+                "
+              >
+                <img
+                  src={tech.icon}
+                  alt={tech.name}
+                  className="w-7 h-7 sm:w-8 sm:h-8 object-contain"
+                />
+              </div>
+
+              <span className="text-white/70 text-[11px] sm:text-xs">
+                {tech.name}
               </span>
             </div>
           ))}
