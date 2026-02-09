@@ -31,27 +31,40 @@ const Certification = () => {
                 onClick={() => setActiveCert(cert)}
                 className="
                   text-left
+                  cursor-pointer
                   group
                   rounded-2xl
                   bg-white/5
                   backdrop-blur-lg
                   border border-white/10
-                  p-5
+                  p-4
                   transition
-                  hover:-translate-y-2
                   hover:bg-white/10
+                  hover:-translate-y-1
                   hover:shadow-[0_20px_60px_-15px_rgba(255,255,255,0.15)]
+
+                  flex gap-4
+                  sm:flex-col
                 "
               >
-                {/* PDF PREVIEW */}
-                <div className="relative overflow-hidden rounded-xl mb-4 bg-black/20">
+                {/* PREVIEW */}
+                <div
+                  className="
+                    w-[120px] h-[80px]
+                    sm:w-full sm:h-auto
+                    flex-shrink-0
+                    overflow-hidden
+                    rounded-xl
+                    bg-black/20
+                    relative
+                  "
+                >
                   <iframe
                     src={cert.file}
                     title={cert.title}
                     className="
-                      w-full
-                      h-40 sm:h-44
-                      rounded-lg
+                      w-full h-full
+                      sm:h-44
                       pointer-events-none
                       transition
                       duration-500
@@ -59,14 +72,15 @@ const Certification = () => {
                     "
                   />
 
-                  {/* HOVER OVERLAY */}
+                  {/* OVERLAY — DESKTOP ONLY */}
                   <div
                     className="
+                      hidden sm:flex
                       absolute inset-0
                       bg-black/40
                       opacity-0
                       group-hover:opacity-100
-                      flex items-center justify-center
+                      items-center justify-center
                       text-white text-sm font-medium
                       transition
                     "
@@ -75,12 +89,38 @@ const Certification = () => {
                   </div>
                 </div>
 
-                <h3 className="text-white font-medium mb-1">
-                  {cert.title}
-                </h3>
-                <p className="text-white/50 text-sm">
-                  {cert.issuer}
-                </p>
+                {/* TEXT */}
+                <div
+                  className="
+                    flex flex-col
+                    justify-between
+                    flex-1
+                    h-[80px]
+                    sm:h-auto 
+                  "
+                >
+                  <div>
+                    <h3 className="text-white font-medium text-sm leading-snug line-clamp-2 mb-1">
+                      {cert.title}
+                    </h3>
+                    <p className="text-white/50 text-xs sm:text-sm">
+                      {cert.issuer}
+                    </p>
+                  </div>
+
+                  {/* MOBILE CTA */}
+                  <span
+                    className="
+                      inline-flex items-center gap-1
+                      text-xs
+                      text-white/40
+                      sm:hidden
+                      self-end
+                    "
+                  >
+                    View certificate →
+                  </span>
+                </div>
               </button>
             ))}
           </div>

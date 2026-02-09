@@ -5,48 +5,46 @@ import Vector4 from "../assets/images/Vector-4.png";
 
 const BackgroundDecor = () => {
   return (
-    <div className="pointer-events-none absolute inset-0 z-0 w-full h-full">
-      {/* TOP RIGHT */}
+    <div className="pointer-events-none absolute inset-0 z-0">
+      
+      {/* TOP RIGHT – HERO */}
       <img
         src={Vector1}
         alt=""
         className="
           absolute
-          -top-0
-          -right-0
+          top-[0%] right-0
         "
       />
 
-      {/* LEFT BOTTOM */}
+      {/* LOWER LEFT – ABOUT */}
       <img
         src={Vector2}
         alt=""
         className="
           absolute
-          -bottom-200
-          -left-0
-
+          top-[15%] left-0
         "
       />
 
-      {/* {/* CENTER DECOR (OPTIONAL) */}
+      {/* MID RIGHT – PORTFOLIO */}
       <img
         src={Vector3}
         alt=""
         className="
           absolute
-          -bottom-550
-          -right-0
+          bottom-[32%] right-0
         "
       />
+
+      {/* DEEP BOTTOM LEFT – CERT / FOOTER */}
       <img
         src={Vector4}
         alt=""
         className="
           absolute
-          -bottom-700
-          -left-0
-        "
+          bottom-[10%] left-0
+       "
       />
     </div>
   );

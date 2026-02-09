@@ -44,27 +44,37 @@ const Portfolio = () => {
               className="
                 cursor-pointer
                 group
-                relative
                 rounded-2xl
                 bg-white/5
                 backdrop-blur-lg
                 border border-white/10
                 p-4
                 transition
-                hover:-translate-y-2
                 hover:bg-white/10
+                hover:-translate-y-1
                 hover:shadow-[0_20px_60px_-15px_rgba(255,255,255,0.15)]
+
+                flex flex-row gap-4
+                sm:flex-col
               "
             >
               {/* IMAGE */}
-              <div className="overflow-hidden rounded-xl mb-4">
+              <div
+                className="
+                  w-[120px] h-[80px]
+                  sm:w-full sm:h-auto
+                  flex-shrink-0
+                  overflow-hidden
+                  rounded-xl
+                "
+              >
                 <img
                   src={project.image}
                   alt={project.title}
                   className="
-                    w-full
-                    aspect-[16/10]
+                    w-full h-full
                     object-cover
+                    sm:aspect-[16/10]
                     transition
                     duration-500
                     group-hover:scale-105
@@ -73,23 +83,34 @@ const Portfolio = () => {
               </div>
 
               {/* TEXT */}
-              <div className="flex flex-col gap-1">
-                <h3 className="text-white font-medium">
-                  {project.title}
-                </h3>
-                <p className="text-white/50 text-sm">
-                  {project.category}
-                </p>
+              <div
+                className="
+                  flex flex-col
+                  justify-between
+                  flex-1
+                  h-[80px]
+                  sm:h-auto  sm:gap-2
+                "
+              >
+                {/* TITLE */}
+                <div>
+                  <h3 className="text-white font-medium text-sm leading-snug line-clamp-2">
+                    {project.title}
+                  </h3>
+                  <p className="text-white/50 text-xs sm:text-sm">
+                    {project.category}
+                  </p>
+                </div>
 
                 {/* SEE DETAIL */}
                 <span
                   className="
-                    self-end
                     inline-flex items-center gap-1
                     text-xs
                     text-white/40
                     transition
                     group-hover:text-white
+                    self-end
                   "
                 >
                   See details
