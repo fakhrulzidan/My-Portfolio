@@ -98,7 +98,7 @@ const Portfolio = () => {
                     {project.title}
                   </h3>
                   <p className="text-white/50 text-xs sm:text-sm">
-                    {project.category}
+                    {project.category} | {project.type}
                   </p>
                 </div>
 

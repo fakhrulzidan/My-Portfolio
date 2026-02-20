@@ -39,7 +39,7 @@ const ProjectModal = ({ project, onClose }) => {
             bg-[length:300px_220px] sm:bg-[length:514.67px_386px]
             z-0
             pointer-events-none
-            opacity-25 sm:opacity-60
+            opacity-25 sm:opacity-30
           "
           style={{
             backgroundImage: `url(${Doodle})`,
@@ -104,23 +104,23 @@ const ProjectModal = ({ project, onClose }) => {
             </div>
 
             {/* META + TECH */}
-            <div className="space-y-6 md:ps-6">
+            <div className="space-y-3 md:ps-3">
               {/* META */}
-              <div className="space-y-2 text-sm text-white/70">
+              <div className="space-y-2 text-base text-white text-white/75">
                 <p>
-                  <span className="font-medium text-white">Type:</span>{" "}
+                  <span className="font-medium text-lg text-white">Type:</span>{" "}
                   {project.type}
                 </p>
                 <p>
-                  <span className="font-medium text-white">Role:</span>{" "}
+                  <span className="font-medium text-lg text-white">Role:</span>{" "}
                   {project.role}
                 </p>
                 <p>
-                  <span className="font-medium text-white">Date:</span>{" "}
+                  <span className="font-medium text-lg text-white">Date:</span>{" "}
                   {project.date}
                 </p>
               </div>
-
+              <div className="h-px bg-white/10" />
               {/* TECH STACK */}
               <div>
                 <p className="text-white font-medium mb-2">Tech Stack</p>
@@ -133,7 +133,7 @@ const ProjectModal = ({ project, onClose }) => {
                         rounded-full
                         bg-white/10
                         border border-white/15
-                        text-xs text-white
+                        text-sm text-white
                       "
                     >
                       {tech}
@@ -141,11 +141,69 @@ const ProjectModal = ({ project, onClose }) => {
                   ))}
                 </div>
               </div>
+
+              <div className="h-px bg-white/10" />
+              {/* HIGHLIGHTS */}
+              {project.highlights && (
+                <div>
+                  <p className="text-white text-lg font-medium mb-2">
+                    Key Contributions
+                  </p>
+                  <ul className="space-y-2 text-base text-white/75 list-disc list-inside">
+                    {project.highlights.map((item, index) => (
+                      <li key={index}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {/* ACTION BUTTONS */}
+              {project.github && (
+                <div className="pt-2 space-y-2 space-x-2">
+                  {Array.isArray(project.github) ? (
+                    project.github.map((repo, index) => (
+                      <a
+                        key={index}
+                        href={repo.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="
+            inline-flex items-center gap-2
+            px-4 py-2
+            rounded-lg
+            bg-white/10 hover:bg-white/15
+            border border-white/20
+            text-sm text-white
+            transition
+          "
+                      >
+                        {repo.label}
+                      </a>
+                    ))
+                  ) : (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="
+                        inline-flex items-center gap-2
+                        px-4 py-2
+                        rounded-lg
+                        bg-white/10 hover:bg-white/15
+                        border border-white/20
+                        text-sm text-white
+                        transition
+                      "
+                    >
+                      View on GitHub
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
 
             {/* DESCRIPTION */}
             <div className="md:col-span-2 border-t border-white/10 pt-4 sm:pt-6">
-              <p className="text-white/70 leading-relaxed text-sm sm:text-[15px] text-justify max-w-5xl">
+              <p className="text-white leading-relaxed  sm:text-base text-justify max-w-5xl">
                 {project.description}
               </p>
             </div>
