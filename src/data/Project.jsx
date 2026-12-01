@@ -34,7 +34,7 @@ const projects = [
     ],
 
     github: "https://github.com/fakhrulzidan/My-Portfolio.git",
-    demo: "https://fakhrulzidan.dev",
+    demo: "https://fakhrulzidan.vercel.app/",
   },
   {
     title: "Arcrun Mobile App",
