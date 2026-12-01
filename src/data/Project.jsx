@@ -1,15 +1,15 @@
-import img14 from "../assets/images/project/image-14.png";
-import img15 from "../assets/images/project/image-15.png";
-import img16 from "../assets/images/project/image-16.png";
-import img17 from "../assets/images/project/image-17.png";
-import img18 from "../assets/images/project/image-18.png";
-import img19 from "../assets/images/project/image-19.png";
+import arcrun from "../assets/images/project/arcrun-modal.png";
+import jogtrip from "../assets/images/project/jogtrip-modal.png";
+import gardapentagon from "../assets/images/project/garda-pentagon-modal.png";
+import walkrun from "../assets/images/project/walkrun-modal.png";
+import portfolio from "../assets/images/project/portfolio-modal.png";
+import textsummarizer from "../assets/images/project/textsummarizer-app-modal.png";
 
 const projects = [
   {
     title: "Personal Portfolio Website",
     category: "Web Application",
-    image: img18,
+    image: portfolio,
 
     description:
       "A personal portfolio website designed and developed to showcase my projects, skills, and professional profile. The website emphasizes modern UI design, smooth animations, responsive layouts, and reusable component architecture.",
@@ -39,7 +39,7 @@ const projects = [
   {
     title: "Arcrun Mobile App",
     category: "Mobile App",
-    image: img14,
+    image: arcrun,
 
     description:
       "Arcrun is a mobile running application designed for runners and event organizers. The app allows users to discover running events, purchase event tickets, manage their running profile, and view event locations on an interactive map. Event organizers can create and manage running events, including location setup using Google Maps integration.",
@@ -77,7 +77,7 @@ const projects = [
   {
     title: "JogTrip",
     category: "Mobile App",
-    image: img15,
+    image: jogtrip,
     description:
       "JogTrip is an Android application that displays tourist destinations in Yogyakarta. The app presents location-based content with detailed information, focusing on clean UI implementation and fundamental Android development best practices. This project was developed as a final submission for an official Dicoding Android certification.",
 
@@ -98,7 +98,7 @@ const projects = [
   {
     title: "Text Summarizer Mobile App",
     category: "Mobile App",
-    image: img16,
+    image: textsummarizer,
     description:
       "Text Summarizer Mobile App is an Android application that allows users to generate concise summaries from long text directly on their mobile device. The app communicates with a backend Text Summarizer API to process user input and return summarized results efficiently." +
       "The application is built using Jetpack Compose for a modern declarative UI and follows a clean networking approach using Retrofit and Kotlin Coroutines to handle asynchronous API requests.",
@@ -126,7 +126,7 @@ const projects = [
   {
     title: "Text Summarizer API",
     category: "Backend / API",
-    image: img19, // diagram API / screenshot response JSON
+    image: textsummarizer, // diagram API / screenshot response JSON
 
     description:
       "Text Summarizer API is a RESTful backend service built with Python and Flask to support a mobile text summarization application. The API performs extractive summarization using NLTK and is designed for easy integration with mobile clients.",
@@ -148,7 +148,7 @@ const projects = [
   {
     title: "Garda Pentagon",
     category: "Web Application",
-    image: img17,
+    image: gardapentagon,
 
     description:
       "Garda Pentagon is a web-based guest book and administration system developed for Pengadilan Tinggi Agama Gorontalo. The application allows public visitors to submit their information through a guest form, while administrators can securely manage and export guest data through an admin dashboard.",
@@ -166,11 +166,12 @@ const projects = [
     tech: ["PHP", "MySQL", "HTML", "JavaScript", "Tailwind CSS"],
 
     github: "https://github.com/faizjauzah/garda-pentagon",
+    demo: "https://garda-pentagon.pta-gorontalo.net/",
   },
   {
     title: "Walk/Run Training App for Beginner Runners",
     category: "Mobile App",
-    image: img17, // screenshot aplikasi atau frame dari video demo
+    image: walkrun, // screenshot aplikasi atau frame dari video demo
 
     description:
       "A mobile running-training application for beginner runners, built as my undergraduate thesis. The app implements Jeff Galloway's Run-Walk-Run method with five preset difficulty levels and uses Human Activity Recognition (HAR) based on smartphone accelerometer data to validate whether users actually follow the walk and run intervals during a session. The HAR model is built with deep learning and was documented in an IEEE-format paper.",
@@ -192,11 +193,11 @@ const projects = [
       "DeepConvLSTM",
       "Human Activity Recognition",
       "WISDM Dataset",
-      "[TensorFlow / PyTorch]",
+      "PyTorch",
     ],
 
-    github: "[link repo revamp kalau sudah ada]",
-    // demo: "[link video demo kalau sudah diunggah]",
+    github: "https://github.com/fakhrulzidan/Final-Project",
+    demo: "https://drive.google.com/file/d/1FgYSlMXPZeukd_B8XrTsY2P0XN1zdwuI/view?usp=sharing",
   },
 ];
 
