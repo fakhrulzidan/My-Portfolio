@@ -167,6 +167,37 @@ const projects = [
 
     github: "https://github.com/faizjauzah/garda-pentagon",
   },
+  {
+    title: "Walk/Run Training App for Beginner Runners",
+    category: "Mobile App",
+    image: img17, // screenshot aplikasi atau frame dari video demo
+
+    description:
+      "A mobile running-training application for beginner runners, built as my undergraduate thesis. The app implements Jeff Galloway's Run-Walk-Run method with five preset difficulty levels and uses Human Activity Recognition (HAR) based on smartphone accelerometer data to validate whether users actually follow the walk and run intervals during a session. The HAR model is built with deep learning and was documented in an IEEE-format paper.",
+
+    type: "Undergraduate Thesis",
+    role: "Mobile & Machine Learning Developer",
+    date: "Nov 2025 – Nov 2026",
+
+    highlights: [
+      "Implemented the Run-Walk-Run training method with five preset difficulty levels and structured interval schedules for beginner runners",
+      "Built a HAR-based compliance validation that checks from sensor data whether the user is walking or running in each interval",
+      "Trained and compared a DeepConvLSTM model on the WISDM dataset across 7 configurations, reaching 90.12% accuracy",
+    ],
+
+    tech: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Deep Learning",
+      "DeepConvLSTM",
+      "Human Activity Recognition",
+      "WISDM Dataset",
+      "[TensorFlow / PyTorch]",
+    ],
+
+    github: "[link repo revamp kalau sudah ada]",
+    // demo: "[link video demo kalau sudah diunggah]",
+  },
 ];
 
 export default projects;

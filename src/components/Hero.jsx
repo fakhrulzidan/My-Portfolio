@@ -41,7 +41,7 @@ const Hero = () => {
           </p>
 
           <a
-            href="/cv/CV FAKHRUL ZIDAN - ENG.pdf"
+            href="/cv/CV FAKHRUL ZIDAN.pdf"
             download
             className="
               mx-auto md:mx-0

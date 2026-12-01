@@ -114,9 +114,6 @@ const Portfolio = () => {
                   "
                 >
                   See details
-                  <span className="transition group-hover:translate-x-1">
-                    →
-                  </span>
                 </span>
               </div>
             </div>

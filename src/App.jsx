@@ -5,6 +5,7 @@ import About from "./components/AboutMe";
 import Portfolio from "./components/Portofolio";
 import Certification from "./components/Certification";
 import Footer from "./components/Footer";
+import Experience from "./components/Experience";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
+      <Experience />
       <Portfolio />
       <Certification />
       <Footer />

@@ -3,6 +3,7 @@ import { useState } from "react";
 const navItems = [
   { label: "Home", href: "#home" },
   { label: "About Me", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Portfolio", href: "#portfolio" },
   { label: "Contact", href: "#contact" },
 ];
