@@ -18,7 +18,7 @@ const certifications = [
     title: "CEPT Test By CILACS",
     issuer: "CILACS",
     file: "/Certification/CILACS - CEPT.pdf",
-  }
+  },
 ];
 
 export default certifications;

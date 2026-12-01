@@ -6,7 +6,6 @@ import Vector4 from "../assets/images/Vector-4.png";
 const BackgroundDecor = () => {
   return (
     <div className="pointer-events-none absolute inset-0 z-0">
-      
       {/* TOP RIGHT – HERO */}
       <img
         src={Vector1}
